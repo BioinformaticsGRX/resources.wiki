@@ -15,7 +15,7 @@ Here you can find all the resources we use in our projects and others we know. C
 
 
 ***
-#¡Bienvenid@ a la wiki de recursos!
+# ¡Bienvenid@ a la wiki de recursos!
 
 Aquí podrás encontrar todos los recursos que usamos en nuestros proyectos y otros que conocemos. Contacta con nosotros si tienes alguna información o recursos que quieres compartir.
 
