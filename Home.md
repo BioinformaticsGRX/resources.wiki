@@ -6,6 +6,7 @@
 # Welcome to the resources wiki!
 
 Here you can find all the resources we use in our projects and others we know. Contact us if you have some information or sources that you want to share with us.
+
 |Resources| Description|
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Computer science resources | Software guides (non-bioinformatics-related), C.S. theory, and all about codes and useful information about software development (non-bioinformatics-related) |   
