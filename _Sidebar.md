@@ -1,6 +1,7 @@
-[](https://github.com/BioinformaticsGRX/resources/blob/master/rsz_logobio.png )
+![](https://github.com/BioinformaticsGRX/resources/blob/master/rsz_logobio.png)
 
 =====================
+
 - [[Home]]
 
 
