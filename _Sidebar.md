@@ -1,9 +1,10 @@
 ![](https://github.com/BioinformaticsGRX/resources/blob/master/rsz_logobio.png)
 
-=====================
+***
 
-- [[Home]]
+### [Home](https://github.com/BioinformaticsGRX/resources/wiki)
 
+***
 
 ### [Biology resources]
 - [-](-)
