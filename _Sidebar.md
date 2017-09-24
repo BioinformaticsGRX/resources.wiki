@@ -7,11 +7,11 @@
 ***
 
 ### [Biology resources]()
-- [-](-)
+*
 
 ### [Computer Science resources]()
 * 
 
 ### [Bioinformatics Resources]()
-- [Rosalind]
-- []
+- [Rosalind](https://github.com/BioinformaticsGRX/resources/wiki/Rosalind:--Aplatform-for-learning-bioinformatics)
+
