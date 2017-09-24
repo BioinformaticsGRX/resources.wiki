@@ -9,7 +9,7 @@
 ### [Biology resources](https://github.com/BioinformaticsGRX/resources/wiki/Biology-resources)
 *
 
-### [Computer Science resources]()
+### [Computer Science resources](https://github.com/BioinformaticsGRX/resources/wiki/Computer-Science-resources-(SP))
 * 
 
 ### [Bioinformatics Resources](https://github.com/BioinformaticsGRX/resources/wiki/Bioinformatics-resources)
