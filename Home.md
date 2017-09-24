@@ -28,7 +28,7 @@ Contacta con nosotros si tienes alguna información o recursos que quieres compa
 
 |Recursos| Descripción|
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Recursos informáticos | Guías de software (no relacionadas con la bioinformática), teoría informática, y todo sobre códigos e información útil sobre desarrollo de software (no relacionados con la bioinformática) |
+| [Recursos informáticos](https://github.com/BioinformaticsGRX/resources/wiki/Computer-Science-resources-(SP)) | Guías de software (no relacionadas con la bioinformática), teoría informática, y todo sobre códigos e información útil sobre desarrollo de software (no relacionados con la bioinformática) |
 | Recursos biológicos | Libros abiertos, enlaces, diapositivas, y todo sobre la base biológica de la bioinformática |
 | [Recursos de bioinformática](https://github.com/BioinformaticsGRX/resources/wiki/Bioinformatics-resources-(SP)) | Software especializado, enlaces, libros abiertos, códigos y toda la información sobre bioinformática |
 
