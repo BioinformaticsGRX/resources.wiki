@@ -12,6 +12,16 @@
 ### [Computer Science resources]()
 * 
 
-### [Bioinformatics Resources]()
+### [Bioinformatics Resources](https://github.com/BioinformaticsGRX/resources/wiki/Bioinformatics-resources)
 - [Rosalind](https://github.com/BioinformaticsGRX/resources/wiki/Rosalind:--Aplatform-for-learning-bioinformatics)
+***
+En español
 
+### [Biology resources]()
+*
+
+### [Computer Science resources]()
+* 
+
+### [Bioinformatics Resources](https://github.com/BioinformaticsGRX/resources/wiki/Bioinformatics-resources-(SP))
+*
