@@ -1,9 +1,10 @@
-![](https://github.com/BioinformaticsGRX/resources/blob/master/logobio.jpg)
 
+# Welcome to the resources wiki!
 
 #### Spanish below.
 
-# Welcome to the resources wiki!
+![](https://github.com/BioinformaticsGRX/resources/blob/master/logobio.jpg)
+
 
 Here you can find all the resources we use in our projects and others we know. Contact us if you have some information or sources that you want to share with us.
 
@@ -16,6 +17,8 @@ Here you can find all the resources we use in our projects and others we know. C
 
 ***
 # ¡Bienvenid@ a la wiki de recursos!
+
+![](https://github.com/BioinformaticsGRX/resources/blob/master/logobio.jpg)
 
 Aquí podrás encontrar todos los recursos que usamos en nuestros proyectos y otros que conocemos. Contacta con nosotros si tienes alguna información o recursos que quieres compartir.
 
