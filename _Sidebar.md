@@ -1,4 +1,4 @@
-[logo](https://github.com/BioinformaticsGRX/resources/blob/master/logobio.jpg )
+[](https://github.com/BioinformaticsGRX/resources/blob/master/logobio.jpg )
 
 =====================
 - [[Home]]
