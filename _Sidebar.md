@@ -13,7 +13,7 @@
 * 
 
 ### [Bioinformatics Resources](https://github.com/BioinformaticsGRX/resources/wiki/Bioinformatics-resources)
-- [Rosalind](https://github.com/BioinformaticsGRX/resources/wiki/Rosalind:--Aplatform-for-learning-bioinformatics)
+- [Rosalind](https://github.com/BioinformaticsGRX/resources/wiki/Rosalind:--A-platform-for-learning-bioinformatics)
 ***
 #### Páginas en español (SP)
 
