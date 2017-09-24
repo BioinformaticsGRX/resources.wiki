@@ -1,4 +1,4 @@
-## Where can you fin us?
+## Where can you find us?
 
 ### Our social networks:
 
