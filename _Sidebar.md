@@ -6,7 +6,7 @@
 ### [About us](https://github.com/BioinformaticsGRX/resources/wiki/About-Us)
 ***
 
-### [Biology resources]()
+### [Biology resources](https://github.com/BioinformaticsGRX/resources/wiki/Biology-resources)
 *
 
 ### [Computer Science resources]()
