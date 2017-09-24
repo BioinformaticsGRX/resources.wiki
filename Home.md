@@ -9,7 +9,7 @@ Here you can find all the resources we use in our projects and others we know. C
 
 |Resources| Description|
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Computer science resources | Software guides (non-bioinformatics-related), C.S. theory, and all about codes and useful information about software development (non-bioinformatics-related) |   
+| [Computer science resources](https://github.com/BioinformaticsGRX/resources/wiki/Computer-Science-resources) | Software guides (non-bioinformatics-related), C.S. theory, and all about codes and useful information about software development (non-bioinformatics-related) |   
 | Biology resources          | Open books, links, slides, and everything about the biological basis of bioinformatics |                                                                   
 | Bioinformatics resources   |  Specialized software, links, open books, codes and all information about bioinformatics                                                                                                                                                             | 
 
