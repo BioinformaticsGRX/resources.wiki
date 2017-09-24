@@ -6,7 +6,7 @@
 
 [Slack](http://bioinformaticsgrx.slack.com) 
 
-[Twitter](http://www.twitter.com/bioinfoGRX)
+[Twitter](http://www.twitter.com/bioinfGRX)
 
 ### Bioinformatics GRX members:
 We are a interdisciplinary group with members that belong to a differents fields.
