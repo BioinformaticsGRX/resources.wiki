@@ -3,7 +3,7 @@
 ***
 
 ### [Home](https://github.com/BioinformaticsGRX/resources/wiki)
-
+### [About us](https://github.com/BioinformaticsGRX/resources/wiki/About-Us)
 ***
 
 ### [Biology resources]()
