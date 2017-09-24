@@ -2,11 +2,11 @@
 
 ### Our social networks:
 
-[Telegram](t.me/bioinformaticsGRX)
+[Telegram](http://t.me/bioinformaticsGRX)
 
-[Slack](bioinformaticsgrx.slack.com) 
+[Slack](http://bioinformaticsgrx.slack.com) 
 
-[Twitter](www.twitter.com/bioinfoGRX)
+[Twitter](http://www.twitter.com/bioinfoGRX)
 
 ### Bioinformatics GRX members:
 We are a interdisciplinary group with members that belong to a differents fields.
