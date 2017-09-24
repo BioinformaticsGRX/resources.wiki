@@ -17,7 +17,7 @@
 ***
 #### Páginas en español (SP)
 
-### [Recursos de biología]()
+### [Recursos de biología](https://github.com/BioinformaticsGRX/resources/wiki/Biology-resources-(SP))
 *
 
 ### [Recursos de informática](https://github.com/BioinformaticsGRX/resources/wiki/Computer-Science-resources-(SP))
